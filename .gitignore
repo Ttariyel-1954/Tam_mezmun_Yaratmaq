@@ -1,0 +1,28 @@
+# API Keys və GİZLİ məlumatlar
+.env
+*.key
+
+# R faylları
+.Rhistory
+.RData
+.Rproj.user
+
+# Sistem faylları
+.DS_Store
+Thumbs.db
+
+# Test faylları
+test_*.R
+*_test.R
+
+# Backup
+*.backup_*
+*~
+
+# Logs
+*.log
+06_Logs/*
+
+# Temporary
+*.tmp
+*.temp
